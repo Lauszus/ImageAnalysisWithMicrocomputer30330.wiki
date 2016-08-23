@@ -1,4 +1,4 @@
-In order to compile the projects in Eclipse you need to setup you includes and libraries paths like so:
+In order to compile the projects in [Eclipse CDT](https://eclipse.org/cdt) you need to setup your includes and libraries paths like so:
 
 [[images/includes.png]]
 
